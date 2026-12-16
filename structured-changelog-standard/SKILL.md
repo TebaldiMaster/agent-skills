@@ -21,6 +21,8 @@ Use this skill whenever creating or rewriting Changelogs, in-app Changelog/Updat
    5. `### Performance`
    6. `### Documentation & CI/CD`
 
+- **Version Heading Channel Labeling:** Always label every release heading explicitly with `(Stable)` or `(Experimental)` (e.g., `## [1.2.0] - 2026-01-15 (Stable)` or `(Experimental)`), matching GitHub Pre-release status and surfacing the active channel `(Stable)`/`(Experimental)` next to the version badge inside apps and updates.
+
 2. **Indented Platform Tree inside Each Section:**
    - `- **All Platforms:**`
    - `- **Desktop:**`

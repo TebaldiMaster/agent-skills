@@ -14,7 +14,7 @@ Use this skill whenever adding relevant features, updating `CHANGELOG.md`, or pr
 ## Mandatory Rules
 
 1. **Feature Sync from `CHANGELOG.md`:** Whenever a relevant feature ships, update the **Features** and **Tech Stack** sections across all localized READMEs directly from verified `CHANGELOG.md` entries (never duplicating platform tables inside Feature bullets).
-2. **`Warnings` Placement:** Place any user-facing **Warnings** section immediately **below `Purpose`**.
+2. **`Warnings` Placement & Release Channels:** Place any user-facing **Warnings** section immediately **below `Purpose`**, and include a clear non-technical **`Release Channels (Stable vs Experimental)`** explanation so users understand the difference between tested Stable builds and early-preview Experimental pre-releases.
 3. **Compatibility & System Requirements Table:** Place a clear **Compatibility & System Requirements table** directly **above Installation** covering every target OS, minimum version, architecture, package format/UI, dependencies, disk space, and offline support.
 4. **All-Platform Installation Guides + Real Verification:**
    - Provide concrete install instructions for **every platform** the project builds for (Linux, Windows, macOS, Android, iOS, etc.).

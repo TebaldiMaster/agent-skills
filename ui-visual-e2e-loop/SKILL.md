@@ -12,7 +12,7 @@ Activate this skill **after completing implementation on each platform** (and be
 
 ## Tooling & Consent Policy
 
-- Use already-available local test runners and headless framebuffers first (e.g., `xvfb-run`, GTK/Qt snapshot scripts, Playwright when already present, or simulator/unit runners).
+- Use already-available local test runners and headless framebuffers first (e.g., `xvfb-run`, Playwright/Chromium for Web E2E when available, Maestro CLI for mobile flows when device/emulator is available). When both web (`webapp-testing`) and mobile (`maestro-mobile-testing`) visual harnesses are installed, run both consistently across UI changes.
 - Never install external test browsers or mobile harnesses (`playwright`, Chromium, `maestro`, emulators) without checking free disk space and asking explicit developer consent first.
 
 ## Closed-Loop Workflow
