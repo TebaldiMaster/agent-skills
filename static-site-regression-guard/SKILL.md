@@ -15,5 +15,5 @@ Use whenever editing static documentation/landing websites or GitHub Pages workf
 
 1. **Snapshot Baseline First:** Keep a documented spec + known-good baseline copy before refactors.
 2. **Post-Edit Regression Check:** Diff current site files against the baseline and confirm zero unintended removal of download links, compatibility sections, interactive forms, CSP headers, or i18n keys.
-3. **Release Size Sync:** After release CI workflows compile binaries (`gh release view <tag> --json assets`), synchronize displayed approximate asset file sizes and storage requirements on the site.
+3. **Asynchronous Per-Platform Release Size Sync:** As soon as each OS release CI job finishes compiling (`gh release view <tag> --json assets`), immediately synchronize only the completed platform's download file sizes on the website without blocking on slower runners, then update remaining OSes as they complete.
 4. **Live Deploy Verification:** Watch GitHub Pages deployment until `completed` and verify the live URL serves updated scripts and styles with strict CSP hygiene.
