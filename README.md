@@ -16,6 +16,7 @@ Curated, project-agnostic workflow **Skills (`SKILL.md`)** for Antigravity CLI (
 | [`error-code-taxonomy`](error-code-taxonomy/SKILL.md) | Enforces readable `<APP>-<MOD>-<NNN> <SHORT_NAME>` error codes, Wide Event report formatting, next-launch crash capture, anti-injection sanitization, and `ERRORS_GUIDE.md` audits. |
 | [`feedback-email-github-workflow`](feedback-email-github-workflow/SKILL.md) | Guides developers to configure an HTTPS email form provider to their inbox and standardize feedback, crash recovery prompts, 7-day log cleanup, and external GitHub Issues fallbacks. |
 | [`ui-visual-e2e-loop`](ui-visual-e2e-loop/SKILL.md) | Runs an autonomous multi-state UI verification, screenshot capture, vision inspection, and bug-fix loop across Desktop, Web, and Mobile. |
+| [`approval-gate-autonomous-execution`](approval-gate-autonomous-execution/SKILL.md) | Reviews understanding and asks approval before a new version; after approval runs everything autonomously, pausing only for privileged or irreversible actions with a clear explanation. |
 | [`plan-before-coding-confirm`](plan-before-coding-confirm/SKILL.md) | Presents a clear implementation & verification plan and waits for confirmation before editing application code. |
 | [`project-conversation-router`](project-conversation-router/SKILL.md) | Keeps work on each project anchored to one canonical conversation instead of fragmenting across scattered chats. |
 
