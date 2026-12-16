@@ -1,0 +1,34 @@
+---
+name: ui-visual-e2e-loop
+description: >-
+  Runs an autonomous multi-state UI verification, screenshot capture, vision
+  inspection, and bug-fix loop after implementing changes on Desktop, Web, or
+  Mobile apps without installing unapproved external tools.
+---
+
+# Automated Multi-State UI Verification & Visual Bug-Fix Loop
+
+Activate this skill **after completing implementation on each platform** (and before committing/releasing) so visual defects, broken icons, layout collisions, wrong labels, or broken state transitions are caught and repaired in an automated loop.
+
+## Tooling & Consent Policy
+
+- Use already-available local test runners and headless framebuffers first (e.g., `xvfb-run`, GTK/Qt snapshot scripts, Playwright when already present, or simulator/unit runners).
+- Never install external test browsers or mobile harnesses (`playwright`, Chromium, `maestro`, emulators) without checking free disk space and asking explicit developer consent first.
+
+## Closed-Loop Workflow
+
+1. **Map the Multi-State Test Matrix:**
+   - Startup / default layout & first-run prompts
+   - Primary workspace modes (compact vs chart/expanded, Light vs Dark themes, edge contrast colors)
+   - Interactive inputs (inline math/keypads, column swaps, fee/tax toggles)
+   - Responsive breakpoints (narrow portrait vs wide landscape, UI zoom scaling)
+   - Modals & popovers (opaque dropdowns, links, error/crash recovery modals)
+2. **Capture Visual Artifacts & Runtime Logs:**
+   - Run automated unit/integration tests and capture PNG screenshots per state, recording any toolkit layout/console warnings.
+3. **Vision Inspection Checklist (`read_file` on Screenshots):**
+   - Zero broken/missing icon triangles or unregistered asset glyphs
+   - Zero clipped labels, occluded buttons, or overflowing toolbars across breakpoints/zoom
+   - Clean opacity & contrast across translucent themes and opaque popovers
+   - Accurate live computed text matching the tested state
+4. **Autonomous Self-Healing Loop:**
+   - If any functional, log, or visual defect is detected: diagnose root cause, patch cleanly, re-run tests, re-capture screenshots, and visually re-verify before completing the task.
