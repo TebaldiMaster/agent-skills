@@ -6,13 +6,14 @@ Curated, project-agnostic workflow **Skills (`SKILL.md`)** for Antigravity CLI (
 
 ---
 
-## Available Skills (`12`)
+## Available Skills (`13`)
 
 ### Git, Safety & Agent Workflow
 | Skill | What It Does |
 | :--- | :--- |
 | [`git-auto-execute`](git-auto-execute/SKILL.md) | Runs non-privileged `git` commands directly using clean, standalone, prefix-matchable invocations so CLI allowlists work reliably. |
 | [`ask-before-installing-missing-resource`](ask-before-installing-missing-resource/SKILL.md) | Checks existing local packages first and requires explicit user consent before installing any missing OS tool, runtime, or dependency. |
+| [`error-code-taxonomy`](error-code-taxonomy/SKILL.md) | Enforces readable `<APP>-<MOD>-<NNN> <SHORT_NAME>` error codes, Wide Event report formatting, next-launch crash capture, anti-injection sanitization, and `ERRORS_GUIDE.md` audits. |
 | [`plan-before-coding-confirm`](plan-before-coding-confirm/SKILL.md) | Presents a clear implementation & verification plan and waits for confirmation before editing application code. |
 | [`project-conversation-router`](project-conversation-router/SKILL.md) | Keeps work on each project anchored to one canonical conversation instead of fragmenting across scattered chats. |
 
